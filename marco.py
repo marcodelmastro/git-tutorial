@@ -40,5 +40,5 @@ def primes_up_to(limit: int) -> list[int]:
 
 
 if __name__ == "__main__":
-    print("First 10 Fibonacci numbers:", [fibonacci(i) for i in range(10)])
-    print("Primes up to 50:", primes_up_to(50))
+    print("First 20 Fibonacci numbers:", [fibonacci(i) for i in range(20)])
+    print("Primes up to 100:", primes_up_to(100))
